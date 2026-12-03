@@ -21,7 +21,7 @@
       about_p1:
         "Je mi 25&nbsp;let, pocházím ze Žatce a&nbsp;studuji marketingovou komunikaci na UTB ve Zlíně. Na volné noze se věnuji online marketingu, sociálním sítím, grafice a&nbsp;tvorbě webů. Spolupracuji především s&nbsp;organizacemi, podnikateli a&nbsp;menšími firmami.",
       about_p2:
-        "Zkušenosti jsem získával mimo jiné během čtyř let v&nbsp;turistickém komplexu Chrámu chmele a&nbsp;piva, kde jsem pracoval přímo s&nbsp;návštěvníky. Díky tomu vím, jak důležité je nejdřív pochopit, pro koho komunikace vzniká a&nbsp;co má vlastně předat. Stejně přistupuji i&nbsp;ke spolupráci s&nbsp;klienty. Nejdříve se snažím poznat jejich potřeby a&nbsp;představy, teprve potom hledám konkrétní řešení.",
+        "Zkušenosti jsem získával mimo jiné během čtyř let v&nbsp;turistickém komplexu Chrámu chmele a&nbsp;piva, kde jsem pracoval přímo s&nbsp;návštěvníky. Díky tomu vím, jak důležité je nejdříve pochopit, pro koho komunikace vzniká a&nbsp;co má vlastně předat. Stejně přistupuji i&nbsp;ke spolupráci s&nbsp;klienty. Nejdříve se snažím poznat jejich potřeby a&nbsp;představy, teprve potom hledám konkrétní řešení.",
       about_p3:
         'Rád cestuji a&nbsp;poznávám nová místa. Díky práci na volné noze můžu cestování spojit s&nbsp;prací a&nbsp;studijní pobyty v&nbsp;zahraničí mi ukázaly spoustu nových pohledů a&nbsp;přístupů. I&nbsp;proto mě baví zkoušet nové věci a&nbsp;učit se od lidí kolem sebe. Zážitky z&nbsp;cest sdílím na <a href="https://www.instagram.com/ondrej.kubanek/" target="_blank" rel="noopener">Instagramu</a>.',
       about_p4:
@@ -29,7 +29,7 @@
       about_h1_title: "Žatec, Praha, Pardubice",
       about_h1_sub: "Místo působení",
       about_h2_title: "UTB ve Zlíně",
-      about_h2_sub: "Marketingová komunikace (dříve Bc. Multimédia v&nbsp;ekonomické praxi)",
+      about_h2_sub: "Mgr. Marketingová komunikace (dříve Bc. Multimédia v&nbsp;ekonomické praxi)",
       about_h3_title: "Španělsko 🇪🇸 Dánsko 🇩🇰 Irsko 🇮🇪",
       about_h3_sub: "Studijní pobyty na Erasmu",
       services_title: "Služby.",
