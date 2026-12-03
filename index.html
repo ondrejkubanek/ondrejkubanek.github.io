@@ -1,304 +1,388 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="cs">
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        
-        <title>Ondřej Kubánek</title>
-        <meta name="description" content="Ahoj! Jmenuji se Ondřej, je mi 20 let a&nbsp;začínám působit v on-line světě. Přečti si o mně více." />
+
+        <title data-i18n="title">Ondřej Kubánek – online marketing, grafika a&nbsp;weby</title>
+        <meta name="description" data-i18n-attr="content:desc" content="Ondřej Kubánek – online marketing, správa sociálních sítí, grafika a tvorba webů pro kulturu, regiony a malé firmy." />
         <meta name="author" content="Ondřej Kubánek" />
         <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
         <link rel="manifest" href="assets/site.webmanifest">
         <link rel="shortcut icon" type="image/x-icon" href="assets/favicon.ico" />
 
-        <!-- Facebook Meta Tags -->
-        <meta property="og:url" content="http://www.ondrejkubanek.cz/">
-        <meta property="og:image" content="http://www.ondrejkubanek.cz/assets/img/KOCH6034.JPG">
+        <!-- Open Graph -->
+        <meta property="og:url" content="https://ondrejkubanek.cz/">
+        <meta property="og:image" content="https://ondrejkubanek.cz/assets/img/KOCH6034.JPG">
         <meta property="og:title" content="Ondřej Kubánek">
-        <meta property="og:description" content="Ahoj! Jmenuji se Ondřej, je mi 20 let a&nbsp;začínám působit v on-line světě. Přečti si více o mně.">
+        <meta property="og:description" data-i18n-attr="content:desc" content="Ondřej Kubánek – online marketing, správa sociálních sítí, grafika a tvorba webů pro kulturu, regiony a malé firmy.">
         <meta property="og:type" content="website">
+        <meta property="og:locale" content="cs_CZ">
 
         <!-- Twitter Meta Tags -->
         <meta name="twitter:card" content="summary_large_image">
         <meta property="twitter:domain" content="ondrejkubanek.cz">
-        <meta property="twitter:url" content="http://www.ondrejkubanek.cz">
+        <meta property="twitter:url" content="https://ondrejkubanek.cz/">
         <meta name="twitter:title" content="Ondřej Kubánek">
-        <meta name="twitter:description" content="Ahoj! Jmenuji se Ondřej, je mi 20 let a&nbsp;začínám působit v on-line světě. Přečti si více o mně.">
-        <meta name="twitter:image" content="http://www.ondrejkubanek.cz/assets/img/KOCH6034.JPG">
+        <meta name="twitter:description" data-i18n-attr="content:desc" content="Ondřej Kubánek – online marketing, správa sociálních sítí, grafika a tvorba webů pro kulturu, regiony a malé firmy.">
+        <meta name="twitter:image" content="https://ondrejkubanek.cz/assets/img/KOCH6034.JPG">
 
         <!-- Global site tag (gtag.js) - Google Analytics -->
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-LEGW6DWZWG"></script>
         <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'G-LEGW6DWZWG');
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-LEGW6DWZWG');
         </script>
 
-        <script src="https://kit.fontawesome.com/587366a1da.js" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/iconify-icon@2/dist/iconify-icon.min.js"></script>
         <link href="https://fonts.googleapis.com/css?family=Varela+Round" rel="stylesheet" />
         <link href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet" />
+        <link href="css/bootstrap.css" rel="stylesheet" />
         <link href="css/styles.css" rel="stylesheet" />
     </head>
-    <button onclick="topFunction()" class="buttonNahoru" id="buttonUp" ><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
     <body id="page-top">
+        <button onclick="topFunction()" class="buttonNahoru" id="buttonUp" aria-label="Nahoru" data-i18n-attr="aria-label:toTop">
+            <iconify-icon icon="ph:caret-up-light" aria-hidden="true"></iconify-icon>
+        </button>
+
         <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
             <div class="container px-4 px-lg-5">
-                <a class="navbar-brand" onclick="topFunction()" ><img src="">Ondřej Kubánek</a>
-                <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-                    <i class="fas fa-bars"></i>
+                <a class="navbar-brand" href="#page-top" onclick="topFunction(); return false;">Ondřej Kubánek</a>
+                <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Menu" data-i18n-attr="aria-label:menu">
+                    <iconify-icon icon="ph:list-light" aria-hidden="true"></iconify-icon>
                 </button>
                 <div class="collapse navbar-collapse" id="navbarResponsive">
-                    <ul class="navbar-nav ms-auto">
-                        <li class="nav-item"><a class="nav-link nav-link-about" href="#about">About me</a></li>
-                        <li class="nav-item"><a class="nav-link nav-link-projects" href="#projects">Projects</a></li>
-                        <li class="nav-item"><a class="nav-link nav-link-contact" href="#contact">Contact</a></li>
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link nav-link-about" href="#about" data-i18n="nav_about">O&nbsp;mně</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-services" href="#services" data-i18n="nav_services">Služby</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-projects" href="#projects" data-i18n="nav_projects">Projekty</a></li>
+                        <li class="nav-item"><a class="nav-link nav-link-contact" href="#contact" data-i18n="nav_contact">Kontakt</a></li>
+                        <li class="nav-item lang-item">
+                            <button type="button" id="lang-toggle" class="lang-toggle" aria-label="Switch to English" title="Switch to English">
+                                <span class="flag flag-en" aria-hidden="true">
+                                    <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                                        <rect width="60" height="60" fill="#1B3B6F"/>
+                                        <path d="M0 0L60 60M60 0L0 60" stroke="#fff" stroke-width="10"/>
+                                        <path d="M30 0V60M0 30H60" stroke="#fff" stroke-width="18"/>
+                                        <path d="M30 0V60M0 30H60" stroke="#C8102E" stroke-width="10"/>
+                                    </svg>
+                                </span>
+                                <span class="flag flag-cs" aria-hidden="true">
+                                    <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                                        <rect width="60" height="30" fill="#fff"/>
+                                        <rect y="30" width="60" height="30" fill="#D7141A"/>
+                                        <path d="M0 0L30 30L0 60Z" fill="#11457E"/>
+                                    </svg>
+                                </span>
+                            </button>
+                        </li>
                     </ul>
                 </div>
             </div>
         </nav>
+
+        <!-- Hero -->
         <header class="masthead">
             <div class="container px-4 px-lg-5 d-flex h-100 align-items-center justify-content-center">
-                <a class="scroll-down scroll" href="#about"><i class="fas fa-chevron-down" aria-hidden="true"></i></a>
-                <div class="d-flex justify-content-center">
+                <a class="scroll-down scroll" href="#about" aria-label="Dolů" data-i18n-attr="aria-label:down">
+                    <iconify-icon icon="ph:caret-down-light" aria-hidden="true"></iconify-icon>
+                </a>
+                <div class="d-flex justify-content-center hero-content">
                     <div class="text-center">
-                        <h1 class="mx-auto my-0 text-uppercase title-logo" ><!--<img style="height:250px;" src="assets/img/"></h1>!-->
-                        <h2 class="text-white-50 mx-auto mt-2 mb-5"></h2>
+                        <h1 class="hero-title mx-auto my-0" data-i18n="hero_title">Spravuji sociální sítě, tvořím grafiku a&nbsp;weby.</h1>
+                        <p class="hero-sub mx-auto mt-3 mb-4" data-i18n="hero_sub">Pomáhám organizacím, podnikatelům i&nbsp;menším firmám s&nbsp;tím, jak se prezentují online. Každý projekt je jiný, a&nbsp;proto hledám řešení, které dává smysl právě pro něj.</p>
+                        <div class="hero-actions">
+                            <a class="btn-cta" href="mailto:ondrakubanek2001@gmail.com" data-i18n="hero_cta">Napište mi</a>
+                            <a class="btn-cta btn-cta-ghost nav-link-projects" href="#projects" data-i18n="hero_cta2">Moje práce</a>
+                        </div>
                     </div>
                 </div>
             </div>
         </header>
-        <!-- About-->
-        <section class="about-section text-center" id="about">
+
+        <!-- About -->
+        <section class="about-section" id="about">
             <div class="container px-4 px-lg-5">
-                <div class="row gx-4 gx-lg-5 justify-content-center">
-                    <div class="col-lg-8">
-                        <h1 class="text-white mb-4">Hello world.</h1>
-                        <p class="text-white-50">
-                            My name is Ondřej, I’m 23 years old and building my career in digital marketing and multimedia. I come from Žatec, a charming town northwest of Prague inscribed in UNESCO world heritage list. Currently, I finished my studies in multimedia at the Faculty of Economics and Administration in Pardubice. Over the years, I’ve gained diverse experience from my first role as an usher at the Summer Cinema, to spending four years at the tourist complex Temple of Hops and Beer. Today, I manage social media and create websites for small businesses and organizations, helping them strengthen their online presence.
-                            <a class="href-about-more"href="#about-more">MORE</a>
-                        </p>
+                <div class="row gx-4 gx-lg-5 align-items-center">
+                    <div class="col-lg-5 mb-4 mb-lg-0">
+                        <div class="about-photo-wrap">
+                            <img class="img-fluid about-photo" src="assets/img/KOCH6034.JPG" alt="Fotografie Ondřeje Kubánka." data-i18n-attr="alt:photo_alt" />
+                        </div>
                     </div>
-                </div>
-            </div>
-        </section>
-         <!-- About 2 -->
-         <section class="about-more-section" id="about-more">
-            <div class="container px-4 px-lg-5">
-                <!-- Title-->
-                <div class="row gx-0 mb-4 mb-lg-5 align-items-center">
-                    <div class="col-xl-8 col-lg-7"><img class="img-fluid mb-3 mb-lg-0" src="assets/img/KOCH6034.JPG" alt="Photo of me." /></div>
-                    <div class="col-xl-4 col-lg-5">
-                        <div class="featured-text text-center text-lg-left">
-                            <h2 class="text-black mb-4 mt-2">About me.</h2>
-                            <p class="text-black-50 mb-0">
-                                I enjoy meeting people, dicovering and trying new things. I spent one semestr on Erasmus in Denmark 🇩🇰 and previously one semester in Spain 🇪🇸. Being a freelancer allows me the freedom to explore and grow, and I love it. Follow my <a href="https://www.instagram.com/ondrej.kubanek/" target="_blank">instagram</a>. Interested in collaborating or connecting? Feel free to reach out! 😊 <a class="nav-link-contact" href="#contact">Contact</a></p>
+                    <div class="col-lg-7">
+                        <div class="about-content">
+                            <span class="about-eyebrow" data-i18n="about_eyebrow">O&nbsp;mně</span>
+                            <h2 class="h1 text-black mb-4" data-i18n="about_title">Ahoj, jsem Ondřej.</h2>
+                            <p class="about-text mb-3" data-i18n="about_p1">
+                                Je mi 25&nbsp;let, pocházím ze Žatce a&nbsp;studuji marketingovou komunikaci na UTB ve Zlíně. Na volné noze se věnuji online marketingu, sociálním sítím, grafice a&nbsp;tvorbě webů. Spolupracuji především s&nbsp;organizacemi, podnikateli a&nbsp;menšími firmami.
+                            </p>
+                            <p class="about-text mb-3" data-i18n="about_p2">
+                                Zkušenosti jsem získával mimo jiné během čtyř let v&nbsp;turistickém komplexu Chrámu chmele a&nbsp;piva, kde jsem pracoval přímo s&nbsp;návštěvníky. Díky tomu vím, jak důležité je nejdřív pochopit, pro koho komunikace vzniká a&nbsp;co má vlastně předat. Stejně přistupuji i&nbsp;ke spolupráci s&nbsp;klienty. Nejdříve se snažím poznat jejich potřeby a&nbsp;představy, teprve potom hledám konkrétní řešení.
+                            </p>
+                            <p class="about-text mb-3" data-i18n="about_p3">
+                                Rád cestuji a&nbsp;poznávám nová místa. Díky práci na volné noze můžu cestování spojit s&nbsp;prací a&nbsp;studijní pobyty v&nbsp;zahraničí mi ukázaly spoustu nových pohledů a&nbsp;přístupů. I&nbsp;proto mě baví zkoušet nové věci a&nbsp;učit se od lidí kolem sebe. Zážitky z&nbsp;cest sdílím na <a href="https://www.instagram.com/ondrej.kubanek/" target="_blank" rel="noopener">Instagramu</a>.
+                            </p>
+                            <p class="about-text mb-4" data-i18n="about_p4">
+                                Máte zájem o&nbsp;spolupráci? <a class="nav-link-contact" href="#contact">Napište mi</a>. Rád si poslechnu, co plánujete.
+                            </p>
+
+                            <div class="row gx-3 gy-3 about-highlights">
+                                <div class="col-sm-4">
+                                    <div class="about-highlight-item">
+                                        <strong data-i18n="about_h1_title">Žatec, Praha, Pardubice</strong>
+                                        <span data-i18n="about_h1_sub">Místo působení</span>
+                                    </div>
+                                </div>
+                                <div class="col-sm-4">
+                                    <div class="about-highlight-item">
+                                        <strong data-i18n="about_h2_title">UTB ve Zlíně</strong>
+                                        <span data-i18n="about_h2_sub">Marketingová komunikace (dříve Bc. Multimédia v&nbsp;ekonomické praxi)</span>
+                                    </div>
+                                </div>
+                                <div class="col-sm-4">
+                                    <div class="about-highlight-item">
+                                        <strong data-i18n="about_h3_title">Španělsko 🇪🇸 Dánsko 🇩🇰 Irsko 🇮🇪</strong>
+                                        <span data-i18n="about_h3_sub">Studijní pobyty na Erasmu</span>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-        <!-- Projects-->
+
+        <!-- Services (4 políčka v mřížce 2x2) -->
+        <section class="services-section" id="services">
+            <div class="container px-4 px-lg-5">
+                <h2 class="text-white mb-5 text-center" data-i18n="services_title">Služby.</h2>
+                <div class="row gx-4 gy-4 justify-content-center">
+                    <div class="col-md-6">
+                        <div class="service-card">
+                            <iconify-icon class="service-icon" icon="ph:megaphone-light" aria-hidden="true"></iconify-icon>
+                            <h3 data-i18n="s1_title">Sociální sítě a&nbsp;obsah</h3>
+                            <p data-i18n="s1_text">Správa sociálních sítí, tvorba příspěvků, textů a&nbsp;krátkých videí. Pomůžu vám s&nbsp;pravidelnou komunikací i&nbsp;propagací konkrétní akce, organizace nebo firmy.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="service-card">
+                            <iconify-icon class="service-icon" icon="ph:pen-nib-light" aria-hidden="true"></iconify-icon>
+                            <h3 data-i18n="s2_title">Grafika a&nbsp;vizuální styl</h3>
+                            <p data-i18n="s2_text">Od návrhu vizuální identity až po plakáty, brožury a&nbsp;grafiku na sociální sítě. Dbám na to, aby jednotlivé materiály spolu ladily a&nbsp;dobře fungovaly v&nbsp;online i&nbsp;tištěné podobě.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="service-card">
+                            <iconify-icon class="service-icon" icon="ph:browser-light" aria-hidden="true"></iconify-icon>
+                            <h3 data-i18n="s3_title">Weby a&nbsp;online prezentace</h3>
+                            <p data-i18n="s3_text">Tvorba přehledných webů na míru i&nbsp;nastavení firemních profilů na Googlu a&nbsp;v&nbsp;Mapách. Aby se o&nbsp;vás lidé snadno dozvěděli a&nbsp;našli vše, co potřebují.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="service-card">
+                            <iconify-icon class="service-icon" icon="ph:presentation-light" aria-hidden="true"></iconify-icon>
+                            <h3 data-i18n="s4_title">Přednášky</h3>
+                            <p data-i18n="s4_text">Přednáším o&nbsp;digitálním nomádství, práci na dálku a&nbsp;základech online marketingu. Pro školy, studenty i&nbsp;širokou veřejnost.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
         <section class="projects-section bg-light" id="projects">
             <div class="container px-4 px-lg-5">
-                
-                <div class="row mb-small gx-0 mb-lg-0 justify-content-center">
-                    <div class="col-lg-12  text-center ">
-                        <h1 class="text-black mb-5">Projects.</h1>
+                <h2 class="h1 text-black mb-5 text-center" data-i18n="projects_title">Projekty.</h2>
+
+                <!-- Online marketing -->
+                <h3 class="proj-group-title" data-i18n="g_marketing">Online marketing</h3>
+                <div class="row gx-4 gy-4">
+                    <div class="col-md-6">
+                        <div class="proj-item">
+                            <h4 data-i18n="m1_title">Městské divadlo Žatec</h4>
+                            <p class="proj-meta">Městské divadlo Žatec &middot; <span data-i18n="ongoing">probíhající</span></p>
+                            <p data-i18n="m1_text">Propagace divadelních představení a&nbsp;akcí, správa sociálních sítí, tvorba krátkých videí, newsletterů a&nbsp;aktualizace webu.</p>
+                        </div>
                     </div>
-                    <!-- Project 1 Row-->
-                    <div class="col-lg-6"><img class="img-fluid" src="assets/img/divadlo_zatec.jpg" alt="Štít Městského divadla v Žatci." /></div>
+                    <div class="col-md-6">
+                        <div class="proj-item">
+                            <h4 data-i18n="m2_title">Žatecká Dočesná</h4>
+                            <p class="proj-meta">Městské divadlo Žatec &middot; <span data-i18n="ongoing">probíhající</span></p>
+                            <p data-i18n="m2_text">Online komunikace tradičních slavností chmele a&nbsp;piva. Starám se o&nbsp;web, obsahový týmový plán, grafiku a&nbsp;sociální sítě i&nbsp;videa přímo z&nbsp;dění festivalu.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="proj-item">
+                            <h4 data-i18n="m3_title">Multikulturní týden Pardubice</h4>
+                            <p class="proj-meta">Mezi Vlnami z.&nbsp;s. &middot; <span data-i18n="ongoing">probíhající</span></p>
+                            <p data-i18n="m3_text">Web festivalu, obsahový plán, komunikace s&nbsp;partnery, sociální sítě, videa a&nbsp;grafika pro festival plný kultur, hudby a&nbsp;chutí.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="proj-item">
+                            <h4 data-i18n="m4_title">Žatec a&nbsp;krajina žateckého chmele</h4>
+                            <p class="proj-meta"><span data-i18n="m4_client">Město Žatec</span> &middot; <span data-i18n="ongoing">probíhající</span></p>
+                            <p data-i18n="m4_text">Správa a&nbsp;koordinace sociálních sítí památky UNESCO, tvorba a&nbsp;editace videí, příprava vizuálních materiálů a&nbsp;spolupráce na obsahu webu.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Grafický design / branding -->
+                <h3 class="proj-group-title" data-i18n="g_branding">Grafický design a&nbsp;branding</h3>
+                <div class="row gx-4 gy-4">
                     <div class="col-lg-6">
-                        <div class="bg-black text-center h-100 project">
-                            <div class="d-flex h-100">
-                                <div class="project-text w-100 my-auto text-center text-lg-left">
-                                    <h4 class="text-white">Městské divadlo Žatec</h4>
-                                    <p class="mb-0 text-white-50">Website graphic design creation, analytical tools, securing new hosting services, restructuring of social networks and their management.</p>
-                                    <hr class="d-none d-lg-block mb-0 ms-0" /><a href="https://www.divadlozatec.cz" target="_blank">www.divadlozatec.cz</a>
-                                </div>
-                            </div>
+                        <div class="proj-item">
+                            <h4 data-i18n="b1_title">Vizuální identita Městského divadla Žatec</h4>
+                            <p class="proj-meta">Městské divadlo Žatec &middot; 2024</p>
+                            <p data-i18n="b1_text">Nový vizuální styl divadla. Od úvodní analýzy a&nbsp;návrhu konceptu až po grafický manuál s&nbsp;pravidly pro používání loga, barev a&nbsp;písma.</p>
                         </div>
                     </div>
-                </div>
-                <!-- Project 2 Row-->
-                <div class="row mb-small gx-0 justify-content-center">
-                    <div class="col-lg-6"><img class="img-fluid" src="assets/img/openairopera.jpg" alt="Představení živé opery v Letním kině." /></div>
-                    <div class="col-lg-6 order-lg-first">
-                        <div class="bg-black text-center h-100 project">
-                            <div class="d-flex h-100">
-                                <div class="project-text w-100 my-auto text-center text-lg-right">
-                                    <h4 class="text-white">Open Air Opera Žatec</h4>
-                                    <p class="mb-0 text-white-50">Complete web presentation design, domain transfer, website administration, copywriting.</p>
-                                    <hr class="d-none d-lg-block mb-0 me-0" /><a href="https://www.operazivevzatci.cz" target="_blank">www.operazivevzatci.cz</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                 <!-- Project 3 Row-->
-                 <div class="row mb-small gx-0 mb-lg-0 justify-content-center">
-                    <div class="col-lg-6"><img class="img-fluid" src="assets/img/chram.jpg" alt="Chmelový maják." /></div>
                     <div class="col-lg-6">
-                        <div class="bg-black text-center h-100 project">
-                            <div class="d-flex h-100">
-                                <div class="project-text w-100 my-auto text-center text-lg-left">
-                                    <h4 class="text-white">Chrám Chmele a&nbsp;Piva</h4>
-                                    <p class="mb-0 text-white-50">Complete web presentation design for a&nbsp;tourist complex in close collaboration with the organization.</p>
-                                    <hr class="d-none d-lg-block mb-0 ms-0" /><a href="https://www.chchp.cz" target="_blank">www.chchp.cz</a>
-                                </div>
-                            </div>
+                        <div class="proj-item">
+                            <h4 data-i18n="b2_title">Rebranding vizuální identity Dočesné</h4>
+                            <p class="proj-meta"><span data-i18n="b2_client">Město Žatec</span> &middot; 2026 &middot; <span data-i18n="collab">spolupráce</span></p>
+                            <p data-i18n="b2_text">Nová podoba vizuální identity slavností navazující na vizuální styl města Žatce. Úprava loga, grafický manuál, tiskoviny, šablony pro sociální sítě i&nbsp;podklady pro LED obrazovky.</p>
                         </div>
                     </div>
                 </div>
-                
-                <!-- Project 4 Row-->
-                <div class="row mb-small gx-0 justify-content-center">
-                    <div class="col-lg-6"><img class="img-fluid" src="assets/img/docesna.png" alt="Náměstí Svobody v Žatci o Dočesnou." /></div>
-                    <div class="col-lg-6 order-lg-first">
-                        <div class="bg-black text-center h-100 project">
-                            <div class="d-flex h-100">
-                                <div class="project-text w-100 my-auto text-center text-lg-right">
-                                    <h4 class="text-white">Slavnosti chmele a&nbsp;piva Dočesná</h4>
-                                    <p class="mb-0 text-white-50">
-                                        Complete web presentation design, domain transfer, website administration, restructuring of social networks and their management, marketing.</p>
-                                    <hr class="d-none d-lg-block mb-0 me-0" /><a href="https://www.docesna.cz" target="_blank">www.docesna.cz</a>
-                                </div>
+                <p class="proj-note" data-i18n="b_more">Kromě komplexních vizuálních identit se věnuji také běžné grafice – od plakátů a&nbsp;letáků přes brožury až po bannery a&nbsp;příspěvky na sociální sítě.</p>
+
+                <!-- Weby -->
+                <h3 class="proj-group-title" data-i18n="g_web">Weby</h3>
+                <div class="row gx-4 gy-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="web-card">
+                            <img src="assets/img/divadlo_zatec.jpg" alt="Štít Městského divadla v Žatci." data-i18n-attr="alt:w1_alt" loading="lazy" />
+                            <div class="web-card-body">
+                                <h4 data-i18n="w1_title">Městské divadlo Žatec</h4>
+                                <p data-i18n="w1_text">Návrh a&nbsp;tvorba nového webu divadla s&nbsp;důrazem na přehledný program a&nbsp;snadnou orientaci diváků. Součástí bylo i&nbsp;nastavení analytiky a&nbsp;převod na nový hosting.</p>
+                                <a href="https://www.divadlozatec.cz" target="_blank" rel="noopener">www.divadlozatec.cz</a>
                             </div>
                         </div>
                     </div>
-                </div>
-               
-                <!-- Project 5 Row-->
-                <div class="row mb-small gx-0 mb-lg-0 justify-content-center">
-                    <div class="col-lg-6"><img class="img-fluid" src="assets/img/prefa_zatec.jpg" alt="Administrativní budova Prefa Žatec." /></div>
-                    <div class="col-lg-6">
-                        <div class="bg-black text-center h-100 project">
-                            <div class="d-flex h-100">
-                                <div class="project-text w-100 my-auto text-center text-lg-left">
-                                    <h4 class="text-white">Prefa Žatec</h4>
-                                    <p class="mb-0 text-white-50">Website creation, analytical tools, changing hosting services, copywriting.</p>
-                                    <hr class="d-none d-lg-block mb-0 ms-0" /><a href="https://www.prefazatec.cz" target="_blank">www.prefazatec.cz</a>
-                                </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="web-card">
+                            <img src="assets/img/chram.jpg" alt="Chmelový maják." data-i18n-attr="alt:w2_alt" loading="lazy" />
+                            <div class="web-card-body">
+                                <h4 data-i18n="w2_title">Chrám chmele a&nbsp;piva</h4>
+                                <p data-i18n="w2_text">Kompletní web turistického komplexu vytvořený od prvního návrhu až po finální realizaci. Představuje jednotlivé expozice a&nbsp;prohlídkové okruhy.</p>
+                                <a href="https://www.chchp.cz" target="_blank" rel="noopener">www.chchp.cz</a>
                             </div>
                         </div>
                     </div>
-                </div>
-                
-                <!-- Project 6 Row-->
-                <div class="row mb-small gx-0 justify-content-center">
-                    <div class="col-lg-6"><img class="img-fluid" src="assets/img/multikulturni_tyden.jpg" alt="Tanešní vystoupení na Multikulturním týdnu v Pardubicích." /></div>
-                    <div class="col-lg-6 order-lg-first">
-                        <div class="bg-black text-center h-100 project">
-                            <div class="d-flex h-100">
-                                <div class="project-text w-100 my-auto text-center text-lg-right">
-                                    <h4 class="text-white">Multikulturní týden Pardubice</h4>
-                                    <p class="mb-0 text-white-50">Creation of a&nbsp;web presentation for Europe Direct and its festival of diverse cultures and tastes. The collaboration is ongoing.</p>
-                                    <hr class="d-none d-lg-block mb-0 me-0" /><a href="https://www.multikulturnityden.cz" target="_blank">www.multikulturnityden.cz</a>
-                                </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="web-card">
+                            <img src="assets/img/docesna.png" alt="Náměstí Svobody v Žatci o Dočesnou." data-i18n-attr="alt:w3_alt" loading="lazy" />
+                            <div class="web-card-body">
+                                <h4 data-i18n="w3_title">Slavnosti chmele a&nbsp;piva Dočesná</h4>
+                                <p data-i18n="w3_text">Web tradičních žateckých slavností, který slouží jako hlavní rozcestník celého festivalu. Návštěvníci zde najdou program, mapu areálu i&nbsp;důležité informace pro návštěvníky a&nbsp;stánkaře. Součástí mé práce je také tvorba obsahu, SEO a&nbsp;průběžná správa a&nbsp;rozvoj webu.</p>
+                                <a href="https://www.docesna.cz" target="_blank" rel="noopener">www.docesna.cz</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="web-card">
+                            <img src="assets/img/multikulturni_tyden.jpg" alt="Taneční vystoupení na Multikulturním týdnu v Pardubicích." data-i18n-attr="alt:w4_alt" loading="lazy" />
+                            <div class="web-card-body">
+                                <h4 data-i18n="w4_title">Multikulturní týden Pardubice</h4>
+                                <p data-i18n="w4_text">Web festivalu, který představuje program jednotlivých dnů, doprovodné akce i&nbsp;zapojené organizace. Pomáhá návštěvníkům zorientovat se v&nbsp;pestré nabídce festivalu.</p>
+                                <a href="https://www.multikulturnityden.cz" target="_blank" rel="noopener">www.multikulturnityden.cz</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="web-card">
+                            <img src="assets/img/blahodarnapece.jpg" alt="Blahodárná péče Žatec" loading="lazy" />
+                            <div class="web-card-body">
+                                <h4 data-i18n="w5_title">Blahodárná péče</h4>
+                                <p data-i18n="w5_text">Webová prezentace pro Štěpánku a&nbsp;Lenku, která představuje nabídku masáží a&nbsp;relaxačních procedur. Při její tvorbě jsem se zaměřil na příjemný vzhled, přehlednou prezentaci služeb a&nbsp;jednoduchou orientaci.</p>
+                                <a href="https://www.blahodarnapece.cz" target="_blank" rel="noopener">www.blahodarnapece.cz</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="web-card">
+                            <img src="assets/img/siticko.jpg" alt="Interiér Šitíčka u divadla." data-i18n-attr="alt:w6_alt" loading="lazy" />
+                            <div class="web-card-body">
+                                <h4 data-i18n="w6_title">Šitíčko u&nbsp;divadla</h4>
+                                <p data-i18n="w6_text">Nový web pro lokální šicí dílnu, který představuje služby a&nbsp;ukazuje ukázky realizovaných prací. Nechybí ani praktické informace o&nbsp;provozu a&nbsp;možnostech využití služeb.</p>
+                                <a href="https://www.sitickoudivadla.cz" target="_blank" rel="noopener">www.sitickoudivadla.cz</a>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Project 7 Row-->
-                <div class="row mb-small gx-0 mb-lg-0 justify-content-center">
-                    <div class="col-lg-6"><img class="img-fluid" src="assets/img/blahodarnapece.jpg" alt="Blahodárná péče Žatec" /></div>
+            
+                <!--
+                <h3 class="proj-group-title" data-i18n="g_refs">Reference</h3>
+                <div class="row gx-4 gy-4">
                     <div class="col-lg-6">
-                        <div class="bg-black text-center h-100 project">
-                            <div class="d-flex h-100">
-                                <div class="project-text w-100 my-auto text-center text-lg-left">
-                                    <h4 class="text-white">Blahodárná péče</h4>
-                                    <p class="mb-0 text-white-50">Graphic design and website creation for a&nbsp;massage salon, SEO.</p>
-                                    <hr class="d-none d-lg-block mb-0 ms-0" /><a href="https://www.blahodarnapece.cz" target="_blank">www.blahodarnapece.cz</a>
-                                </div>
-                            </div>
-                        </div>
+                        <blockquote class="ref-quote">
+                            <p>text</p>
+                            <footer>Jméno</footer>
+                        </blockquote>
                     </div>
                 </div>
-                 <!-- Project 8 Row-->
-                <div class="row mb-small gx-0 justify-content-center">
-                    <div class="col-lg-6"><img class="img-fluid" src="assets/img/siticko.jpg" alt="Interiér Šitíčka u divadla." /></div>
-                    <div class="col-lg-6 order-lg-first">
-                        <div class="bg-black text-center h-100 project">
-                            <div class="d-flex h-100">
-                                <div class="project-text w-100 my-auto text-center text-lg-right">
-                                    <h4 class="text-white">Šitíčko u divadla</h4>
-                                    <p class="mb-0 text-white-50">Website creation and setting online presence for a small local sewing company.</p>
-                                    <hr class="d-none d-lg-block mb-0 me-0" /><a href="https://www.sitickoudivadla.cz" target="_blank">www.sitickoudivadla.cz</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+           -->
             </div>
         </section>
-        <!-- Contact-->
+
+        <!-- Contact -->
         <section class="contact-section" id="contact">
             <div class="container px-4 px-lg-5">
-                <h2 class="text-white mb-4 text-center mt-2">Contact.</h2>
+                <h2 class="text-white mb-4 text-center mt-2" data-i18n="contact_title">Kontakt.</h2>
+                <p class="contact-lead text-center" data-i18n="contact_text">Máte zájem o&nbsp;spolupráci nebo jen potřebujete něco probrat? Napište mi.</p>
+                <div class="text-center">
+                    <a class="btn-cta" href="mailto:ondrakubanek2001@gmail.com" data-i18n="contact_btn">Napsat e-mail</a>
+                </div>
                 <div class="social d-flex justify-content-center">
-                    <a class="mx-2" target="_blank" href="mailto:ondrakubanek2001@gmail.com"><i class="far fa-icon fa-envelope fa-2x"></i></a>
-                    <a class="mx-2" target="_blank" href="https://www.instagram.com/ondrej.kubanek/"><i class="fab fa-icon fa-instagram fa-2x"></i></a>
-                    <a class="mx-2" target="_blank" href="https://m.me/ondra.kubanek"><i class="fab fa-icon fa-facebook-f fa-2x"></i></a>
-                    <a class="mx-2" target="_blank" href="https://www.linkedin.com/in/ondřej-kubánek-425209226/"><i class="fab fa-icon fa-linkedin-in fa-2x"></i></a>
+                    <a class="mx-2" target="_blank" rel="noopener" href="mailto:ondrakubanek2001@gmail.com" aria-label="E-mail"><iconify-icon icon="ph:envelope-simple-light" aria-hidden="true"></iconify-icon></a>
+                    <a class="mx-2" target="_blank" rel="noopener" href="https://www.instagram.com/ondrej.kubanek/" aria-label="Instagram"><iconify-icon icon="ph:instagram-logo-light" aria-hidden="true"></iconify-icon></a>
+                    <a class="mx-2" target="_blank" rel="noopener" href="https://www.youtube.com/@ondrejkubanek" aria-label="YouTube"><iconify-icon icon="ph:youtube-logo-light" aria-hidden="true"></iconify-icon></a>
+                    <a class="mx-2" target="_blank" rel="noopener" href="https://m.me/ondra.kubanek" aria-label="Messenger"><iconify-icon icon="ph:facebook-logo-light" aria-hidden="true"></iconify-icon></a>
+                    <a class="mx-2" target="_blank" rel="noopener" href="https://www.linkedin.com/in/ondřej-kubánek-425209226/" aria-label="LinkedIn"><iconify-icon icon="ph:linkedin-logo-light" aria-hidden="true"></iconify-icon></a>
                 </div>
             </div>
-            <!-- Footer-->
+            <!-- Footer -->
             <footer class="footer text-white-50">
                 <div class="m-0 row px-4 px-lg-5">
                     <div class="col-xl-8 col-lg-8"><b>Ondřej Kubánek</b>
-                        <br>IČO: 17499216
-                        <br>Fyzická osoba zapsaná v&nbsp;živnostenském rejstříku.
-                        <br>Bankovní spojení: 253685888/0600
-                        <br>Nejsem plátce DPH.</div>
+                        <br><span data-i18n="f_ico">IČO</span>: 17499216
+                        <br><span data-i18n="f_reg">Fyzická osoba zapsaná v&nbsp;živnostenském rejstříku.</span>
+                        <br><span data-i18n="f_vat">Nejsem plátce DPH.</span></div>
                     <div id="copy" class="col-xl-4 col-lg-4 text-end">
                         <br>
-                        Copyright &copy; 2021–2025
+                        Copyright &copy; 2021–<span id="year">2026</span>
                     </div>
-                   
                 </div>
-                <div class="col-lg-12" style="text-align: center;">
-                    <a href="http://ondrejkubanek.cz" target="_blank"><img style="width:250px; margin: 2rem; " src="https://ondrejkubanek.cz/assets/logo/ok_copy_white.svg" alt="Created by: Ondřej Kubánek" srcset=""> </a>
+                <div class="col-lg-12 text-center">
+                    <a href="#page-top" onclick="topFunction(); return false;"><img style="width:250px; margin: 2rem;" src="assets/logo/ok_copy_white.svg" alt="Ondřej Kubánek"></a>
                 </div>
             </footer>
         </section>
-        
+
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
         <script src="js/scripts.js"></script>
         <script src="js/jquery.js"></script>
+        <script src="js/lang.js"></script>
         <script>
-     
-            $(".href-about-more").click(function() {
-                $('html, body').animate({
-                    scrollTop: $("#about-more").offset().top
-                }, 1000);
+            $(document).on('click', 'a[href^="#"]', function (e) {
+                var href = this.getAttribute('href');
+                if (href === '#' || href === '#page-top') { return; }
+                var target = $(href);
+                if (target.length) {
+                    e.preventDefault();
+                    $('html, body').animate({ scrollTop: target.offset().top }, 800);
+                }
             });
-            $(".nav-link-about").click(function() {
-                $('html, body').animate({
-                    scrollTop: $("#about").offset().top
-                }, 1000);
-            });
-            $(".scroll").click(function() {
-                $('html, body').animate({
-                    scrollTop: $("#about").offset().top
-                }, 1000);
-            });
-            $(".nav-link-projects").click(function() {
-                $('html, body').animate({
-                    scrollTop: $("#projects").offset().top
-                }, 1000);
-            });
-            $(".nav-link-contact").click(function() {
-                $('html, body').animate({
-                    scrollTop: $("#contact").offset().top
-                }, 1000);
-            });
+
             var mybutton = document.getElementById("buttonUp");
-            window.onscroll = function() {scrollFunction()};
+            window.onscroll = function () { scrollFunction(); };
             function scrollFunction() {
                 if (document.body.scrollTop > 980 || document.documentElement.scrollTop > 980) {
-                    mybutton.style.display = "block";
+                    mybutton.style.display = "flex";
                 } else {
                     mybutton.style.display = "none";
                 }
@@ -306,7 +390,7 @@
             function topFunction() {
                 $('html, body').animate({
                     scrollTop: $("#page-top").offset().top
-                }, 1000);
+                }, 800);
             }
         </script>
     </body>
