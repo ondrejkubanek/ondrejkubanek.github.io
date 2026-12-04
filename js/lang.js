@@ -25,7 +25,7 @@
       about_p3:
         'Rád cestuji a&nbsp;poznávám nová místa. Díky práci na volné noze můžu cestování spojit s&nbsp;prací a&nbsp;studijní pobyty v&nbsp;zahraničí mi ukázaly spoustu nových pohledů a&nbsp;přístupů. I&nbsp;proto mě baví zkoušet nové věci a&nbsp;učit se od lidí kolem sebe. Zážitky z&nbsp;cest sdílím na <a href="https://www.instagram.com/ondrej.kubanek/" target="_blank" rel="noopener">Instagramu</a>.',
       about_p4:
-        'Máte zájem o&nbsp;spolupráci? <a class="nav-link-contact" href="#contact">Napište mi</a>. Rád si poslechnu, co plánujete.',
+        'Máte zájem o&nbsp;spolupráci? <a class="nav-link-contact" href="#contact">Napište mi</a>. Rád si poslechnu Váš příběh.',
       about_h1_title: "Žatec, Praha, Pardubice",
       about_h1_sub: "Místo působení",
       about_h2_title: "UTB ve Zlíně",
@@ -38,13 +38,13 @@
         "Správa sociálních sítí, tvorba příspěvků, textů a&nbsp;krátkých videí. Pomůžu vám s&nbsp;pravidelnou komunikací i&nbsp;propagací konkrétní akce, organizace nebo firmy.",
       s2_title: "Grafika a&nbsp;vizuální styl",
       s2_text:
-        "Od návrhu vizuální identity až po plakáty, brožury a&nbsp;grafiku na sociální sítě. Dbám na to, aby jednotlivé materiály spolu ladily a&nbsp;dobře fungovaly v&nbsp;online i&nbsp;tištěné podobě.",
+        "Komplexní vizuální identity, plakáty, brožury a&nbsp;grafiku na sociální sítě. Dbám na to, aby jednotlivé materiály společně ladily a&nbsp;dobře fungovaly v&nbsp;online i&nbsp;tištěné podobě.",
       s3_title: "Weby a&nbsp;online prezentace",
       s3_text:
         "Tvorba přehledných webů na míru i&nbsp;nastavení firemních profilů na Googlu a&nbsp;v&nbsp;Mapách. Aby se o&nbsp;vás lidé snadno dozvěděli a&nbsp;našli vše, co potřebují.",
       s4_title: "Přednášky",
       s4_text:
-        "Přednáším o&nbsp;digitálním nomádství, práci na dálku a&nbsp;základech online marketingu. Pro školy, studenty i&nbsp;širokou veřejnost.",
+        "Přednáším o&nbsp;digitálním nomádství (práci na dálku) a&nbsp;základech online marketingu. Pro školy, studenty i&nbsp;širokou veřejnost.",
       projects_title: "Projekty.",
       g_marketing: "Online marketing",
       ongoing: "probíhající",
@@ -134,7 +134,7 @@
       about_h1_title: "Žatec, Prague, Pardubice",
       about_h1_sub: "Where I work",
       about_h2_title: "Tomas Bata University in Zlín",
-      about_h2_sub: "Marketing Communication (previously BA in Multimedia in Business Practice)",
+      about_h2_sub: "MA Marketing Communication (previously BA in Multimedia in Business Practice)",
       about_h3_title: "Spain 🇪🇸 Denmark 🇩🇰 Ireland 🇮🇪",
       about_h3_sub: "Erasmus+ study exchanges",
       services_title: "Services.",
